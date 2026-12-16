@@ -1,0 +1,9 @@
+{
+ "_about": "Convention sheet for arXiv:2006.11111v4, committed at V1 before any computation.",
+ "units": "1 kpc = 1000 pc; m in 1e-22 eV; masses in M_sun; (M*/L_B) = 1 as adopted in the paper.",
+ "gamma_definition": "gamma(z) = d ln r0 / d ln M_vir from Eq. 9 = 0.446 (1 + beta(z)); evaluated at z = 0 and z = 8 and over a z grid 0..8 (step 0.01) for the range.",
+ "omega_z": "Om(z) = Om0 (1+z)^3 / (Om0 (1+z)^3 + 1 - Om0) (flat LCDM).",
+ "rounding": "decimal half-up to the printed decimals or significant figures; exponents compared on the absolute value.",
+ "mass_range_rule": "The 300 pc statement is reproduced if M_vir(r0 = 0.3 kpc) from Eq. 9 at z = 0 and at z = 8 both lie within a factor 2 of the printed interval [5e9, 1e10] M_sun, i.e. in [2.5e9, 2e10].",
+ "documentary": "The abstract vs Sect. 3 virial-mass limit is recorded, not computed."
+}

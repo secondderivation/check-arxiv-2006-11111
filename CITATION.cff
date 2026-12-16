@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Cite the reviewed paper as well as this check."
+title: "Second Derivation review of 2006.11111v4"
+version: 0.1.0-rc1
+authors:
+  - name: Second Derivation
+url: https://github.com/secondderivation/check-arxiv-2006-11111
+references:
+  - type: article
+    title: "Fuzzy dark matter and dark matter halo cores"
+    authors:
+      - name: "A. Burkert"
+    doi: 10.3847/1538-4357/abb242
+    url: https://arxiv.org/abs/2006.11111v4

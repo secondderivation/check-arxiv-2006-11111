@@ -1,0 +1,70 @@
+{
+  "paper": "2006.11111v4",
+  "doi": "10.3847/1538-4357/abb242",
+  "checked": "2026-12-14",
+  "paper_files": {
+    "paper": "https://arxiv.org/abs/2006.11111v4",
+    "pdf_sha256": "545d79129fba5bd039fd537e532e6ea1a7c3946363c8d058acf57ff7be92d239",
+    "source_url": "https://arxiv.org/e-print/2006.11111v4",
+    "source_sha256": "b32fcd1e554b9ae4983ec178073e120b4edddb9328666843eaa7b5bbd9604095"
+  },
+  "plans": [
+    {
+      "file": "PROTOCOL.md",
+      "revision": "3a6073863801ff2646a74ced97a1f7ffb296647d",
+      "sha256": "6e2108f3ebadd33d045081d7ba691c8bdba496b76c37a506e234cda43291f65b",
+      "date": "2026-12-15T08:57:38+00:00"
+    },
+    {
+      "file": "conventions.json",
+      "revision": "3a6073863801ff2646a74ced97a1f7ffb296647d",
+      "sha256": "27bfd2f1759ee2822fe24a49abce5a6ec3fcbc5c934b5da18847e5deb2247ce0",
+      "date": "2026-12-15T08:57:38+00:00"
+    }
+  ],
+  "summary_sources": [
+    {
+      "file": "paper_values.json",
+      "revision": "3a6073863801ff2646a74ced97a1f7ffb296647d",
+      "sha256": "b324e7fbfab86b381be76395afd24fe65552015ae14c2d0b6fe4707fa6c9ca23",
+      "date": "2026-12-15T08:57:38+00:00"
+    },
+    {
+      "file": "REPORT-V6.md",
+      "revision": "cf83263b1e32909b42e678e4247d5bf14355aa52",
+      "sha256": "efc4ceef60f90adb13749dda4a8c3a82142fd268090a69491687198ad73078f8",
+      "date": "2026-12-15T15:11:07+00:00"
+    },
+    {
+      "file": "REVIEW.md",
+      "revision": "6b2f9edfd394218bff8cc17f157dbbd3737337d5",
+      "sha256": "5cd21f84dcd6fce6c2f35cac101ece3766e28cff400c76adeb12c7ad9a0d48f8",
+      "date": "2026-12-15T23:40:51+01:00"
+    },
+    {
+      "file": "REVIEW.md",
+      "revision": "807085007721c44b5d1606208133589967983932",
+      "sha256": "10d831e0e1190231e7dddfbede9333e5092ebf3a7095ea3ebbf96c54b4cdfd2f",
+      "date": "2026-12-16T09:27:30+01:00"
+    },
+    {
+      "file": "comparison.csv",
+      "revision": "d7e8dcff909373eb439e33dc9ae3a72acec2e109",
+      "sha256": "6873b71b778611765b6363b3553c4c96d37f56f30be9c8006520662caae755cc",
+      "date": "2026-12-16T09:26:10+01:00"
+    },
+    {
+      "file": "test.py",
+      "revision": "d8fdd640410cc6c4c3097fb0529a54fe42d13ad4",
+      "sha256": "8e7636739f9dc0a279859911638de855b97378cd7c992d7b1f070a600cd71a83",
+      "date": "2026-12-16T09:25:24+01:00"
+    },
+    {
+      "file": "c4.json",
+      "revision": "e428f2c1063ff37fead94618dd02ee679e81309c",
+      "sha256": "86fc7c8be67b38e6f0a3e0e8743c07167b9768ee0ec5d0781f50f5276b504ad7",
+      "date": "2026-12-15T09:59:26+00:00"
+    }
+  ],
+  "values_sha256": "6f4ef1a15e2db83d887b7e83e553185fde23da32421bc2dd3641f83ea860f810"
+}
